@@ -1,2 +1,3 @@
-# urh2006.github.io
-Compatibility redirects for the ApricotPlayer website and privacy policy after the move to WeAreApricot.
+# ApricotPlayer website redirects
+
+Keeps the original project and privacy links working after the move to [WeAreApricot](https://weareapricot.github.io/ApricotPlayer/). The source website is maintained in [ApricotPlayer](https://github.com/WeAreApricot/ApricotPlayer/tree/main/site).
